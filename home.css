@@ -115,10 +115,11 @@
 .home .me-bio p:last-child{margin-bottom:0}
 
 /* media buying: two proof screenshots side by side */
-.home .proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:1160px;margin:0 auto;align-items:start}
-.home .proof-grid .shotcard{margin:0;max-width:none;display:block}
-.home .shotcard figcaption{margin:16px 4px 2px;font-size:15px;font-weight:600;color:var(--navy)}
-.home .shotcard.dark{background:#1a1a22}
+.home .proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:1160px;margin:0 auto;align-items:stretch}
+.home .proof-grid .shotcard{margin:0;max-width:none;display:flex;flex-direction:column;padding:28px}
+.home .proof-grid .shotcard img{width:100%;aspect-ratio:3/2;object-fit:contain;border-radius:12px}
+.home .shotcard figcaption{margin:20px 4px 0;font-size:16px;font-weight:600;color:var(--navy);line-height:1.4}
+.home .shotcard.dark{background:#1b1b23}
 .home .shotcard.dark figcaption{color:#e6e9ee}
 @media(max-width:900px){.home .proof-grid{grid-template-columns:1fr;gap:22px}}
 
