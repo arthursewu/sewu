@@ -58,11 +58,11 @@ em{font-style:normal}
 /* nav */
 .nav{position:sticky;top:0;z-index:50;background:var(--navy)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:18px 30px}
-/* proportions locked to the merch lockup: mark ink 52x34, wordmark 42, gap 14.3 */
-.nav .brand,footer .brand{display:flex;align-items:center;gap:.34em;text-decoration:none;color:#fff;font-size:21px}
-.nav .brand b,footer .brand b{font-size:1em;font-weight:800;letter-spacing:-.03em}
-.nav .brand .mk,footer .brand .mk{width:1.238em;height:.809em;display:block;flex:0 0 1.238em;color:var(--lime)}
-.nav ul{list-style:none;display:flex;align-items:center;gap:34px;margin:0;padding:0 0 12px;border-bottom:1px solid rgba(255,255,255,.45)}
+/* logo: nested-squares mark (D6) + spaced SEWU wordmark */
+.nav .brand,footer .brand{display:flex;align-items:center;gap:.6em;text-decoration:none;color:#fff;font-size:20px}
+.nav .brand b,footer .brand b{font-family:"Inter Tight",Inter,sans-serif;font-size:1em;font-weight:600;letter-spacing:.32em;text-transform:uppercase}
+.nav .brand .mk,footer .brand .mk{width:1.2em;height:1.2em;display:block;flex:0 0 1.2em}
+.nav ul{list-style:none;display:flex;align-items:center;gap:34px;margin:0;padding:0}
 .nav a.lnk{color:#fff;text-decoration:none;font-size:15px;font-weight:500;text-transform:uppercase;white-space:nowrap;
   background:linear-gradient(var(--lime),var(--lime)) left bottom/0 2px no-repeat;padding-bottom:3px;transition:background-size .3s var(--ease)}
 .nav a.lnk:hover,.nav a.lnk[aria-current]{background-size:100% 2px}
