@@ -103,3 +103,23 @@
   .home .fmt-grid{grid-template-columns:1fr;gap:48px}
   .home .phone{max-width:250px}
 }
+
+/* intro: photo, name, one line */
+.home .intro-band{background:var(--soft)}
+.home .me-card{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:620px;margin:0 auto}
+.home .me-card img{width:132px;height:132px;border-radius:50%;object-fit:cover;margin-bottom:22px;box-shadow:0 0 0 6px #fff,0 18px 40px rgba(12,30,45,.18)}
+.home .me-name{font-family:"Inter Tight",Inter,sans-serif;font-size:clamp(28px,3vw,38px);font-weight:600;letter-spacing:-.02em;margin:0 0 4px;color:var(--navy)}
+.home .me-role{font-size:15px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:0 0 18px}
+.home .me-bio{font-size:clamp(17px,1.6vw,20px);line-height:1.55;color:var(--lead);margin:0;max-width:46ch}
+.home .me-bio p{margin:0 0 14px;max-width:none}
+.home .me-bio p:last-child{margin-bottom:0}
+
+/* media buying: two proof screenshots side by side */
+.home .proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:1160px;margin:0 auto;align-items:start}
+.home .proof-grid .shotcard{margin:0;max-width:none;display:block}
+.home .shotcard figcaption{margin:16px 4px 2px;font-size:15px;font-weight:600;color:var(--navy)}
+.home .shotcard.dark{background:#1a1a22}
+.home .shotcard.dark figcaption{color:#e6e9ee}
+@media(max-width:900px){.home .proof-grid{grid-template-columns:1fr;gap:22px}}
+
+.home .h-light.alt{background:#fff}
