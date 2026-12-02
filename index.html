@@ -29,8 +29,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=rb3">
-    <link rel="stylesheet" href="home.css?v=rb1">
+    <link rel="stylesheet" href="style.css?v=v2">
+    <link rel="stylesheet" href="home.css?v=v3">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -61,6 +61,7 @@
       "publisher": { "@type": "Person", "name": "Arthur Sewu" }
     }
     </script>
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 
 <body class="home">
@@ -79,30 +80,43 @@
 
     <main id="main" tabindex="-1">
 
-        <!-- 01 CREATIVE STRATEGY -->
-        <section class="h-light" id="creative">
+        <!-- CURRENT SPEND (navy hero) -->
+        <section class="h-hero" id="creative">
+            <svg class="hero-graph" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="hgBack" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#145a5f"/><stop offset=".6" stop-color="#1c8c8a"/><stop offset="1" stop-color="#2fd0c4"/></linearGradient>
+<linearGradient id="hgFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f4b"/><stop offset="1" stop-color="#0c1e2d"/></linearGradient>
+</defs>
+<path class="hg-back" d="M0,560 L0,465 L12,461 L24,449 L36,454 L48,439 L61,423 L73,424 L85,422 L97,387 L109,394 L121,390 L133,381 L145,387 L157,376 L169,380 L182,374 L194,357 L206,353 L218,337 L230,328 L242,337 L254,357 L266,344 L278,332 L290,333 L303,322 L315,327 L327,316 L339,316 L351,305 L363,297 L375,282 L387,282 L399,291 L411,298 L424,306 L436,294 L448,283 L460,282 L472,266 L484,268 L496,268 L508,254 L520,260 L532,285 L545,265 L557,264 L569,272 L581,274 L593,220 L605,201 L617,204 L629,189 L641,197 L653,201 L666,203 L678,198 L690,196 L702,195 L714,196 L726,199 L738,198 L750,208 L762,204 L774,201 L787,172 L799,160 L811,161 L823,153 L835,148 L847,155 L859,147 L871,153 L883,162 L895,158 L908,152 L920,143 L932,128 L944,112 L956,117 L968,77 L980,35 L992,35 L1004,45 L1016,63 L1029,65 L1041,58 L1053,58 L1065,62 L1077,71 L1089,67 L1101,60 L1113,65 L1125,66 L1137,71 L1150,60 L1162,70 L1174,62 L1186,54 L1198,52 L1210,36 L1222,41 L1234,46 L1246,43 L1258,45 L1271,54 L1283,52 L1295,52 L1307,51 L1319,57 L1331,63 L1343,62 L1355,93 L1367,90 L1379,89 L1392,73 L1404,83 L1416,79 L1428,84 L1440,76 L1440,560 Z" fill="url(#hgBack)"/>
+<path class="hg-edge" d="M0,465 L12,461 L24,449 L36,454 L48,439 L61,423 L73,424 L85,422 L97,387 L109,394 L121,390 L133,381 L145,387 L157,376 L169,380 L182,374 L194,357 L206,353 L218,337 L230,328 L242,337 L254,357 L266,344 L278,332 L290,333 L303,322 L315,327 L327,316 L339,316 L351,305 L363,297 L375,282 L387,282 L399,291 L411,298 L424,306 L436,294 L448,283 L460,282 L472,266 L484,268 L496,268 L508,254 L520,260 L532,285 L545,265 L557,264 L569,272 L581,274 L593,220 L605,201 L617,204 L629,189 L641,197 L653,201 L666,203 L678,198 L690,196 L702,195 L714,196 L726,199 L738,198 L750,208 L762,204 L774,201 L787,172 L799,160 L811,161 L823,153 L835,148 L847,155 L859,147 L871,153 L883,162 L895,158 L908,152 L920,143 L932,128 L944,112 L956,117 L968,77 L980,35 L992,35 L1004,45 L1016,63 L1029,65 L1041,58 L1053,58 L1065,62 L1077,71 L1089,67 L1101,60 L1113,65 L1125,66 L1137,71 L1150,60 L1162,70 L1174,62 L1186,54 L1198,52 L1210,36 L1222,41 L1234,46 L1246,43 L1258,45 L1271,54 L1283,52 L1295,52 L1307,51 L1319,57 L1331,63 L1343,62 L1355,93 L1367,90 L1379,89 L1392,73 L1404,83 L1416,79 L1428,84 L1440,76" fill="none" stroke="#5ee8da" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+<path class="hg-front" d="M0,560 L0,555 L12,513 L24,533 L36,500 L48,494 L61,479 L73,503 L85,483 L97,450 L109,470 L121,441 L133,462 L145,438 L157,447 L169,438 L182,429 L194,428 L206,419 L218,401 L230,393 L242,409 L254,410 L266,400 L278,409 L290,410 L303,393 L315,415 L327,391 L339,404 L351,362 L363,379 L375,368 L387,372 L399,352 L411,359 L424,397 L436,350 L448,377 L460,371 L472,318 L484,325 L496,349 L508,312 L520,310 L532,372 L545,331 L557,349 L569,323 L581,339 L593,299 L605,247 L617,259 L629,268 L641,287 L653,295 L666,254 L678,268 L690,279 L702,266 L714,275 L726,254 L738,247 L750,259 L762,251 L774,274 L787,243 L799,234 L811,214 L823,207 L835,203 L847,242 L859,241 L871,244 L883,212 L895,206 L908,245 L920,212 L932,211 L944,173 L956,185 L968,148 L980,101 L992,110 L1004,90 L1016,143 L1029,152 L1041,112 L1053,125 L1065,144 L1077,136 L1089,121 L1101,113 L1113,135 L1125,112 L1137,161 L1150,145 L1162,150 L1174,150 L1186,131 L1198,118 L1210,111 L1222,111 L1234,140 L1246,128 L1258,103 L1271,145 L1283,134 L1295,136 L1307,136 L1319,122 L1331,153 L1343,151 L1355,173 L1367,174 L1379,172 L1392,139 L1404,164 L1416,127 L1428,146 L1440,144 L1440,560 Z" fill="url(#hgFront)"/>
+<path class="hg-dash" d="M0,480 L12,482 L24,485 L36,485 L48,500 L61,533 L73,539 L85,520 L97,503 L109,502 L121,502 L133,482 L145,463 L157,460 L169,423 L182,421 L194,411 L206,400 L218,394 L230,401 L242,368 L254,350 L266,346 L278,344 L290,341 L303,342 L315,361 L327,345 L339,340 L351,335 L363,350 L375,338 L387,346 L399,335 L411,336 L424,322 L436,346 L448,335 L460,318 L472,301 L484,303 L496,290 L508,286 L520,288 L532,282 L545,275 L557,266 L569,279 L581,262 L593,244 L605,248 L617,230 L629,212 L641,217 L653,209 L666,193 L678,205 L690,200 L702,191 L714,203 L726,195 L738,189 L750,197 L762,197 L774,231 L787,230 L799,232 L811,231 L823,214 L835,196 L847,202 L859,190 L871,197 L883,211 L895,210 L908,222 L920,225 L932,235 L944,237 L956,246 L968,230 L980,223 L992,218 L1004,199 L1016,202 L1029,184 L1041,183 L1053,170 L1065,171 L1077,160 L1089,151 L1101,148 L1113,160 L1125,174 L1137,155 L1150,148 L1162,137 L1174,101 L1186,109 L1198,94 L1210,83 L1222,85 L1234,84 L1246,64 L1258,73 L1271,78 L1283,74 L1295,84 L1307,79 L1319,88 L1331,86 L1343,77 L1355,67 L1367,59 L1379,53 L1392,82 L1404,87 L1416,43 L1428,30 L1440,30" fill="none" stroke="#d3f05f" stroke-width="2" stroke-dasharray="7 9" vector-effect="non-scaling-stroke"/>
+</svg>
             <div class="wrap">
-                <h1 class="h2">Current spend <em>on my ads.</em></h1>
-                <div class="bigcard">
-                    <svg class="bc-art" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="bcg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ee08f" stop-opacity=".5"/><stop offset=".75" stop-color="#3ee08f" stop-opacity="0"/></linearGradient></defs><path d="M0,110 C120,104 200,114 260,88 S380,72 430,52 S520,36 600,10 L600,300 L0,300 Z" fill="url(#bcg)"/><path d="M0,110 C120,104 200,114 260,88 S380,72 430,52 S520,36 600,10" fill="none" stroke="#7ff5b6" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
-                    <p class="bc-num">$33,061.70</p>
-                </div>
+                <h1 class="hero-in">Current spend <em>on my ads.</em></h1>
+                <p class="hero-num hero-in d2" data-count="33061.70" data-decimals="2" data-prefix="$" data-count-delay="350">$33,061.70</p>
             </div>
         </section>
 
-        <!-- 02 MEDIA BUYING -->
-        <section class="h-light alt" id="media">
+        <!-- MEDIA BUYING -->
+        <section class="h-light" id="media">
             <div class="wrap">
-                <p class="kicker dark">Media buying</p>
-                <h2>Black Friday 2026: <em>$302,685</em> in one day.</h2>
-                <div class="mb-grid">
-                    <figure class="shotcard">
-                        <img src="assets/black-friday-2026.webp" width="607" height="426" loading="lazy"
-                            alt="Shopify total sales chart: $302,685.34 on November 27, 2026, up 80% on November 26">
-                    </figure>
-                    <div class="mb-stats">
-                        <div class="statcard"><p class="sc-num">+80%</p><p class="sc-lab">more sales than the day before</p></div>
-                        <div class="statcard teal"><p class="sc-num">2 months</p><p class="sc-lab">as @zzecom&rsquo;s media buyer</p></div>
+                <p class="eyebrow center" data-fade>Media buying</p>
+                <h2 class="center" data-fade data-delay="80">Black Friday 2026: <em>$302,685</em> in one day.</h2>
+                <figure class="shotcard" data-fade>
+                    <img src="assets/black-friday-2026.webp" width="607" height="426" loading="lazy"
+                        alt="Shopify total sales chart: $302,685.34 on November 27, 2026, up 80% on November 26">
+                </figure>
+                <div class="stat-row">
+                    <div class="statcard a" data-fade>
+                        <svg class="art" viewBox="0 0 440 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="40" cy="190" r="4.2" fill="#5ee8da" opacity="0.18"/><circle cx="40" cy="172" r="4.2" fill="#5ee8da" opacity="0.18"/><circle cx="40" cy="154" r="4.2" fill="#5ee8da" opacity="0.18"/><circle cx="76" cy="190" r="4.2" fill="#5ee8da" opacity="0.26"/><circle cx="76" cy="172" r="4.2" fill="#5ee8da" opacity="0.26"/><circle cx="76" cy="154" r="4.2" fill="#5ee8da" opacity="0.26"/><circle cx="76" cy="136" r="4.2" fill="#5ee8da" opacity="0.26"/><circle cx="76" cy="118" r="4.2" fill="#5ee8da" opacity="0.26"/><circle cx="112" cy="190" r="4.2" fill="#5ee8da" opacity="0.33"/><circle cx="112" cy="172" r="4.2" fill="#5ee8da" opacity="0.33"/><circle cx="112" cy="154" r="4.2" fill="#5ee8da" opacity="0.33"/><circle cx="112" cy="136" r="4.2" fill="#5ee8da" opacity="0.33"/><circle cx="112" cy="118" r="4.2" fill="#5ee8da" opacity="0.33"/><circle cx="148" cy="190" r="4.2" fill="#5ee8da" opacity="0.40"/><circle cx="148" cy="172" r="4.2" fill="#5ee8da" opacity="0.40"/><circle cx="148" cy="154" r="4.2" fill="#5ee8da" opacity="0.40"/><circle cx="148" cy="136" r="4.2" fill="#5ee8da" opacity="0.40"/><circle cx="148" cy="118" r="4.2" fill="#5ee8da" opacity="0.40"/><circle cx="148" cy="100" r="4.2" fill="#5ee8da" opacity="0.40"/><circle cx="148" cy="82" r="4.2" fill="#5ee8da" opacity="0.40"/><circle cx="184" cy="190" r="4.2" fill="#5ee8da" opacity="0.48"/><circle cx="184" cy="172" r="4.2" fill="#5ee8da" opacity="0.48"/><circle cx="184" cy="154" r="4.2" fill="#5ee8da" opacity="0.48"/><circle cx="184" cy="136" r="4.2" fill="#5ee8da" opacity="0.48"/><circle cx="184" cy="118" r="4.2" fill="#5ee8da" opacity="0.48"/><circle cx="184" cy="100" r="4.2" fill="#5ee8da" opacity="0.48"/><circle cx="184" cy="82" r="4.2" fill="#5ee8da" opacity="0.48"/><circle cx="184" cy="64" r="4.2" fill="#5ee8da" opacity="0.48"/><circle cx="184" cy="46" r="4.2" fill="#5ee8da" opacity="0.48"/><circle cx="220" cy="190" r="4.2" fill="#5ee8da" opacity="0.55"/><circle cx="220" cy="172" r="4.2" fill="#5ee8da" opacity="0.55"/><circle cx="220" cy="154" r="4.2" fill="#5ee8da" opacity="0.55"/><circle cx="220" cy="136" r="4.2" fill="#5ee8da" opacity="0.55"/><circle cx="220" cy="118" r="4.2" fill="#5ee8da" opacity="0.55"/><circle cx="220" cy="100" r="4.2" fill="#5ee8da" opacity="0.55"/><circle cx="220" cy="82" r="4.2" fill="#5ee8da" opacity="0.55"/><circle cx="220" cy="64" r="4.2" fill="#5ee8da" opacity="0.55"/><circle cx="220" cy="46" r="4.2" fill="#5ee8da" opacity="0.55"/><circle cx="256" cy="190" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="172" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="154" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="136" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="118" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="100" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="82" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="64" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="46" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="28" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="256" cy="10" r="4.2" fill="#5ee8da" opacity="0.63"/><circle cx="292" cy="190" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="172" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="154" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="136" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="118" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="100" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="82" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="64" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="46" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="28" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="10" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="-8" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="292" cy="-26" r="4.2" fill="#5ee8da" opacity="0.70"/><circle cx="328" cy="190" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="172" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="154" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="136" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="118" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="100" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="82" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="64" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="46" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="28" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="10" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="-8" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="328" cy="-26" r="4.2" fill="#5ee8da" opacity="0.78"/><circle cx="364" cy="190" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="172" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="154" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="136" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="118" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="100" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="82" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="64" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="46" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="28" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="10" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="-8" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="-26" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="-44" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="364" cy="-2" r="4.2" fill="#5ee8da" opacity="0.85"/><circle cx="400" cy="190" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="172" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="154" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="136" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="118" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="100" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="82" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="64" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="46" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="28" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="10" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="-8" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="-26" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="-44" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="-2" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="-20" r="4.2" fill="#5ee8da" opacity="0.93"/><circle cx="400" cy="-38" r="4.2" fill="#5ee8da" opacity="0.93"/></svg>
+                        <p class="sc-num" data-count="80" data-prefix="+" data-suffix="%">+80%</p>
+                        <p class="sc-lab">More sales than the day before</p>
+                    </div>
+                    <div class="statcard b" data-fade data-delay="120">
+                        <svg class="art" viewBox="0 0 440 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><circle cx="70" cy="-20" r="5" fill="#ffffff" opacity="0.12"/><circle cx="70" cy="10" r="5" fill="#ffffff" opacity="0.12"/><circle cx="70" cy="40" r="5" fill="#ffffff" opacity="0.12"/><circle cx="70" cy="70" r="5" fill="#ffffff" opacity="0.12"/><circle cx="70" cy="100" r="5" fill="#ffffff" opacity="0.12"/><circle cx="70" cy="130" r="5" fill="#ffffff" opacity="0.12"/><circle cx="70" cy="160" r="5" fill="#ffffff" opacity="0.12"/><circle cx="108" cy="-20" r="5" fill="#d3f05f" opacity="0.33"/><circle cx="108" cy="10" r="5" fill="#d3f05f" opacity="0.33"/><circle cx="108" cy="40" r="5" fill="#d3f05f" opacity="0.33"/><circle cx="108" cy="70" r="5" fill="#d3f05f" opacity="0.33"/><circle cx="108" cy="100" r="5" fill="#d3f05f" opacity="0.33"/><circle cx="108" cy="130" r="5" fill="#d3f05f" opacity="0.33"/><circle cx="108" cy="160" r="5" fill="#d3f05f" opacity="0.33"/><circle cx="146" cy="-20" r="5" fill="#d3f05f" opacity="0.41"/><circle cx="146" cy="10" r="5" fill="#d3f05f" opacity="0.41"/><circle cx="146" cy="40" r="5" fill="#d3f05f" opacity="0.41"/><circle cx="146" cy="70" r="5" fill="#d3f05f" opacity="0.41"/><circle cx="146" cy="100" r="5" fill="#d3f05f" opacity="0.41"/><circle cx="146" cy="130" r="5" fill="#d3f05f" opacity="0.41"/><circle cx="146" cy="160" r="5" fill="#d3f05f" opacity="0.41"/><circle cx="184" cy="-20" r="5" fill="#d3f05f" opacity="0.49"/><circle cx="184" cy="10" r="5" fill="#d3f05f" opacity="0.49"/><circle cx="184" cy="40" r="5" fill="#d3f05f" opacity="0.49"/><circle cx="184" cy="70" r="5" fill="#d3f05f" opacity="0.49"/><circle cx="184" cy="100" r="5" fill="#d3f05f" opacity="0.49"/><circle cx="184" cy="130" r="5" fill="#d3f05f" opacity="0.49"/><circle cx="184" cy="160" r="5" fill="#d3f05f" opacity="0.49"/><circle cx="222" cy="-20" r="5" fill="#d3f05f" opacity="0.57"/><circle cx="222" cy="10" r="5" fill="#d3f05f" opacity="0.57"/><circle cx="222" cy="40" r="5" fill="#d3f05f" opacity="0.57"/><circle cx="222" cy="70" r="5" fill="#d3f05f" opacity="0.57"/><circle cx="222" cy="100" r="5" fill="#d3f05f" opacity="0.57"/><circle cx="222" cy="130" r="5" fill="#d3f05f" opacity="0.57"/><circle cx="222" cy="160" r="5" fill="#d3f05f" opacity="0.57"/><circle cx="260" cy="-20" r="5" fill="#d3f05f" opacity="0.65"/><circle cx="260" cy="10" r="5" fill="#d3f05f" opacity="0.65"/><circle cx="260" cy="40" r="5" fill="#d3f05f" opacity="0.65"/><circle cx="260" cy="70" r="5" fill="#d3f05f" opacity="0.65"/><circle cx="260" cy="100" r="5" fill="#d3f05f" opacity="0.65"/><circle cx="260" cy="130" r="5" fill="#d3f05f" opacity="0.65"/><circle cx="260" cy="160" r="5" fill="#d3f05f" opacity="0.65"/><circle cx="298" cy="-20" r="5" fill="#d3f05f" opacity="0.73"/><circle cx="298" cy="10" r="5" fill="#d3f05f" opacity="0.73"/><circle cx="298" cy="40" r="5" fill="#d3f05f" opacity="0.73"/><circle cx="298" cy="70" r="5" fill="#d3f05f" opacity="0.73"/><circle cx="298" cy="100" r="5" fill="#d3f05f" opacity="0.73"/><circle cx="298" cy="130" r="5" fill="#d3f05f" opacity="0.73"/><circle cx="298" cy="160" r="5" fill="#d3f05f" opacity="0.73"/><circle cx="336" cy="-20" r="5" fill="#d3f05f" opacity="0.81"/><circle cx="336" cy="10" r="5" fill="#d3f05f" opacity="0.81"/><circle cx="336" cy="40" r="5" fill="#d3f05f" opacity="0.81"/><circle cx="336" cy="70" r="5" fill="#d3f05f" opacity="0.81"/><circle cx="336" cy="100" r="5" fill="#d3f05f" opacity="0.81"/><circle cx="336" cy="130" r="5" fill="#d3f05f" opacity="0.81"/><circle cx="336" cy="160" r="5" fill="#d3f05f" opacity="0.81"/><circle cx="374" cy="-20" r="5" fill="#d3f05f" opacity="0.89"/><circle cx="374" cy="10" r="5" fill="#d3f05f" opacity="0.89"/><circle cx="374" cy="40" r="5" fill="#d3f05f" opacity="0.89"/><circle cx="374" cy="70" r="5" fill="#d3f05f" opacity="0.89"/><circle cx="374" cy="100" r="5" fill="#d3f05f" opacity="0.89"/><circle cx="374" cy="130" r="5" fill="#d3f05f" opacity="0.89"/><circle cx="374" cy="160" r="5" fill="#d3f05f" opacity="0.89"/></svg>
+                        <p class="sc-num" data-count="2" data-suffix=" months">2 months</p>
+                        <p class="sc-lab">As @zzecom&rsquo;s media buyer</p>
                     </div>
                 </div>
             </div>
@@ -112,11 +126,11 @@
         <section class="h-dark">
             <div class="wrap t-grid">
                 <div>
-                    <p class="kicker">From the client</p>
-                    <blockquote>&ldquo;Especially on Black Friday, when we scaled all the way up to <em>300K a day</em>, it really helped us push some extra spend.&rdquo;</blockquote>
-                    <p class="t-who"><b>@zzecom</b><span>&ldquo;He&rsquo;s very good at listening and understanding how you like your account run.&rdquo;</span></p>
+                    <p class="eyebrow" data-fade>From the client</p>
+                    <blockquote data-fade data-delay="80">&ldquo;Especially on Black Friday, when we scaled all the way up to <em>300K a day</em>, it really helped us push some extra spend.&rdquo;</blockquote>
+                    <p class="t-who" data-fade data-delay="160"><b>@zzecom</b><span>&ldquo;He&rsquo;s very good at listening and understanding how you like your account run.&rdquo;</span></p>
                 </div>
-                <div class="t-video">
+                <div class="t-video" data-fade data-delay="120">
                     <video controls playsinline preload="metadata" poster="assets/zzecom-testimonial.jpg" width="720" height="1280">
                         <source src="assets/zzecom-testimonial.mp4" type="video/mp4">
                         <track kind="captions" src="assets/zzecom-testimonial.vtt" srclang="en" label="English" default>
@@ -128,8 +142,8 @@
         <!-- CTA -->
         <section class="h-light cta-band">
             <div class="wrap">
-                <h2>Want this for <em>your brand?</em></h2>
-                <p><a class="pill pill-lg" href="contact/">Work with me</a></p>
+                <h2 data-fade>Want this for <em>your brand?</em></h2>
+                <p data-fade data-delay="100"><a class="btn" href="contact/">Work with me</a></p>
             </div>
         </section>
 
@@ -156,6 +170,7 @@
         </div>
     </footer>
 
+    <script src="site.js?v=v2" defer></script>
 </body>
 
 </html>
