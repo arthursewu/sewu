@@ -1,0 +1,94 @@
+/* homepage only. navy + green, big tight grotesk, textured stat cards. */
+.home{--navy:#0b1622;--navy-2:#0f2130;--green:#3ee08f;--green-2:#7ff5b6;--lime:#d9f99d;--soft:#f3f1f6;--soft-2:#e9edf2;--w:1200px;
+  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+.home h1,.home h2,.home .bc-num,.home .sc-num,.home blockquote{font-family:"Inter Tight",Inter,sans-serif}
+.home em{font-style:normal;color:var(--green)}
+.home main section{border-top:0;padding:0}
+
+/* nav */
+.home .nav{background:var(--navy);backdrop-filter:none;border-bottom:1px solid rgba(255,255,255,.06)}
+.home .nav .wrap{padding:16px 24px}
+.home .nav a.lnk{font-size:14px;font-weight:600;letter-spacing:.02em;color:#c9d4df}
+.home .nav a.lnk:hover{color:#fff}
+.home .pill{display:inline-block;background:var(--green);color:#06210f;font-weight:800;font-size:14.5px;
+  padding:10px 20px;border-radius:999px;text-decoration:none;white-space:nowrap;transition:transform .15s,filter .15s}
+.home .pill:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.home .pill-lg{font-size:17px;padding:16px 32px}
+@media(max-width:620px){.home .nav .hide-sm{display:none}}
+
+/* hero */
+.home .h-hero{position:relative;overflow:hidden;background:var(--noise),radial-gradient(120% 90% at 20% 0%,#16303a 0%,var(--navy) 55%);
+  color:#fff;padding:110px 0 260px}
+.home .hero-chart{position:absolute;left:0;right:0;bottom:0;width:100%;height:380px;pointer-events:none;
+  -webkit-mask-image:linear-gradient(to right,rgba(0,0,0,.25),#000 65%);mask-image:linear-gradient(to right,rgba(0,0,0,.25),#000 65%)}
+.home .h-hero .wrap{position:relative}
+.home .kicker{font-family:'IBM Plex Mono',Consolas,monospace;font-size:12.5px;font-weight:600;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--green);margin:0 0 22px}
+.home .kicker.dark{color:#1f7a50}
+.home .h-hero h1{font-size:clamp(42px,6vw,84px);font-weight:700;line-height:1.02;letter-spacing:-.04em;margin:0 0 30px;max-width:none;color:#fff}
+.home .h-hero h1 .bar{color:#4b5d6e;font-weight:400}
+.home .h-hero .h-sub{font-size:clamp(18px,1.9vw,23px);color:#d6dee7;max-width:46ch;margin:0 0 36px;line-height:1.45}
+.home .h-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin:0}
+.home .ghost{color:#fff;text-decoration:none;font-weight:600;font-size:16px;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px}
+.home .ghost:hover{border-bottom-color:#fff}
+
+/* light sections */
+.home .h-light{background:var(--soft);padding:110px 0}
+.home .h-light.alt{background:#fff}
+.home .h-light h2,.home .h-light h1.h2{font-size:clamp(36px,5.4vw,72px);font-weight:700;line-height:1.02;letter-spacing:-.04em;color:var(--navy);margin:0 0 48px;max-width:18ch}
+
+/* textured dark cards */
+.home .bigcard,.home .statcard{position:relative;overflow:hidden;border-radius:28px;color:#fff;
+  background:var(--noise),radial-gradient(90% 120% at 100% 0%,#1d4f4a 0%,var(--navy-2) 55%,var(--navy) 100%)}
+.home .bigcard{padding:64px 56px 56px;min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;
+  box-shadow:0 30px 70px rgba(11,22,34,.22)}
+.home .bc-art{position:absolute;right:0;top:0;width:65%;height:100%;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 40%);mask-image:linear-gradient(to right,transparent,#000 40%)}
+.home .bc-num{position:relative;font-size:clamp(60px,11vw,150px);font-weight:700;letter-spacing:-.05em;line-height:.9;margin:0 0 16px}
+.home .bc-lab{position:relative;font-size:clamp(17px,1.8vw,21px);color:var(--lime);margin:0;font-weight:600}
+
+/* media buying */
+.home .mb-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.home .shotcard{margin:0;background:#fff;border:1px solid var(--soft-2);border-radius:28px;padding:22px;
+  box-shadow:0 30px 70px rgba(11,22,34,.12);display:flex;align-items:center}
+.home .shotcard img{border-radius:12px}
+.home .mb-stats{display:grid;grid-template-rows:1fr 1fr;gap:28px}
+.home .statcard{padding:36px;display:flex;flex-direction:column;justify-content:flex-end;min-height:200px}
+.home .statcard.teal{background:var(--noise),radial-gradient(120% 120% at 0% 100%,#2c5a2f 0%,#1c3b2c 50%,var(--navy) 100%)}
+.home .sc-num{font-size:clamp(48px,6vw,84px);font-weight:700;letter-spacing:-.045em;line-height:.9;margin:0 0 12px;text-align:right}
+.home .sc-lab{font-size:16px;font-weight:600;color:var(--lime);margin:0;text-align:right}
+
+/* testimonial */
+.home .h-dark{background:var(--navy);color:#fff;padding:110px 0}
+.home .t-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:72px;align-items:center}
+.home blockquote{margin:0 0 34px;font-size:clamp(30px,3.6vw,50px);font-weight:500;line-height:1.12;letter-spacing:-.03em;color:#fff}
+.home .t-who{margin:0;max-width:46ch}
+.home .t-who b{display:block;font-size:18px;margin-bottom:6px}
+.home .t-who span{display:block;color:#a9b6c4;font-size:16px;line-height:1.5}
+.home .t-video{position:relative}
+.home .t-video:before{content:"";position:absolute;inset:-40px;background:radial-gradient(closest-side,rgba(62,224,143,.35),transparent);filter:blur(10px)}
+.home .t-video video{position:relative;display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:24px;background:#000}
+
+/* cta */
+.home .cta-band{text-align:center}
+.home .cta-band h2{margin:0 auto 36px}
+
+/* footer joins the navy */
+.home footer{background:var(--navy)}
+
+@media(max-width:900px){
+  .home .h-hero{padding:72px 0 190px}
+  .home .hero-chart{height:220px}
+  .home .bc-art{width:85%}
+  .home .h-light,.home .h-dark{padding:72px 0}
+  .home .mb-grid,.home .t-grid{grid-template-columns:1fr;gap:22px}
+  .home .t-grid{gap:44px}
+  .home .t-video{max-width:320px}
+  .home .bigcard{padding:40px 28px 32px;min-height:300px;border-radius:22px}
+  .home .statcard{min-height:160px;padding:28px;border-radius:22px}
+  .home .shotcard{padding:12px;border-radius:22px}
+  .home .h-light h2,.home .h-light h1.h2{margin-bottom:32px}
+}
+@media(max-width:640px){.home .h-hero h1 .bar{display:none}.home .h-hero h1 em{display:block}}
+.home .cta-band p{max-width:none;margin:0}

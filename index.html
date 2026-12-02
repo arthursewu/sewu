@@ -28,8 +28,9 @@
     <meta name="theme-color" content="#0d1117">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=proof3">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;600;700;800&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=proof4">
+    <link rel="stylesheet" href="home.css?v=7">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -69,51 +70,71 @@
         <div class="wrap">
             <a class="brand" href=""><svg class="mk" viewBox="6 19 52 34" aria-hidden="true"><rect x="6" y="40" width="12" height="13" rx="3" fill="currentColor"/><rect x="23" y="30" width="14" height="23" rx="3.5" fill="currentColor"/><rect x="42" y="19" width="16" height="34" rx="4" fill="currentColor"/></svg><b>sewu.org</b></a>
             <ul>
-                <li><a class="lnk" href="contact/">Work with me</a></li>
+                <li class="hide-sm"><a class="lnk" href="#creative">Creative strategy</a></li>
+                <li class="hide-sm"><a class="lnk" href="#media">Media buying</a></li>
+                <li><a class="pill" href="contact/">Work with me</a></li>
             </ul>
         </div>
     </nav>
 
-    <main id="main" tabindex="-1" class="plain-page">
-        <div class="wrap">
+    <main id="main" tabindex="-1">
 
-            <div class="me">
-                <img src="assets/arthur.jpg" alt="Arthur Sewu" width="56" height="56">
-                <p><b>Arthur Sewu</b><span>Creative strategist &amp; media buyer</span></p>
-            </div>
-
-            <section class="part">
-                <h2 class="part-h">Creative strategy</h2>
-                <div class="num">
-                    <p class="num-big">$33,061.70</p>
-                    <p class="num-lab">spent on my ads so far</p>
+        <!-- 01 CREATIVE STRATEGY -->
+        <section class="h-light" id="creative">
+            <div class="wrap">
+                <p class="kicker dark">01 &middot; Creative strategy</p>
+                <h1 class="h2">Ads that get <em>budget behind them.</em></h1>
+                <div class="bigcard">
+                    <svg class="bc-art" viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="bcg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ee08f" stop-opacity=".5"/><stop offset=".75" stop-color="#3ee08f" stop-opacity="0"/></linearGradient></defs><path d="M0,110 C120,104 200,114 260,88 S380,72 430,52 S520,36 600,10 L600,300 L0,300 Z" fill="url(#bcg)"/><path d="M0,110 C120,104 200,114 260,88 S380,72 430,52 S520,36 600,10" fill="none" stroke="#7ff5b6" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+                    <p class="bc-num">$33,061.70</p>
+                    <p class="bc-lab">spent on my ads so far</p>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <section class="part">
-                <h2 class="part-h">Media buying</h2>
-                <figure class="shot">
-                    <img src="assets/black-friday-2026.webp" width="607" height="426" loading="lazy"
-                        alt="Shopify total sales chart: $302,685.34 on November 27, 2026">
-                    <figcaption>Black Friday 2026 &middot; $302,685 in one day</figcaption>
-                </figure>
-                <div class="testi">
-                    <video controls playsinline preload="metadata" poster="assets/zzecom-testimonial.jpg"
-                        width="720" height="1280">
+        <!-- 02 MEDIA BUYING -->
+        <section class="h-light alt" id="media">
+            <div class="wrap">
+                <p class="kicker dark">02 &middot; Media buying</p>
+                <h2>Black Friday 2026: <em>$302,685</em> in one day.</h2>
+                <div class="mb-grid">
+                    <figure class="shotcard">
+                        <img src="assets/black-friday-2026.webp" width="607" height="426" loading="lazy"
+                            alt="Shopify total sales chart: $302,685.34 on November 27, 2026, up 80% on November 26">
+                    </figure>
+                    <div class="mb-stats">
+                        <div class="statcard"><p class="sc-num">+80%</p><p class="sc-lab">more sales than the day before</p></div>
+                        <div class="statcard teal"><p class="sc-num">2 months</p><p class="sc-lab">as @zzecom&rsquo;s media buyer</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIAL -->
+        <section class="h-dark">
+            <div class="wrap t-grid">
+                <div>
+                    <p class="kicker">From the client</p>
+                    <blockquote>&ldquo;Especially on Black Friday, when we scaled all the way up to <em>300K a day</em>, it really helped us push some extra spend.&rdquo;</blockquote>
+                    <p class="t-who"><b>@zzecom</b><span>&ldquo;He&rsquo;s very good at listening and understanding how you like your account run.&rdquo;</span></p>
+                </div>
+                <div class="t-video">
+                    <video controls playsinline preload="metadata" poster="assets/zzecom-testimonial.jpg" width="720" height="1280">
                         <source src="assets/zzecom-testimonial.mp4" type="video/mp4">
                         <track kind="captions" src="assets/zzecom-testimonial.vtt" srclang="en" label="English" default>
                     </video>
-                    <div>
-                        <p class="q">&ldquo;He&rsquo;s very good at listening and understanding how you like your
-                            account run.&rdquo;</p>
-                        <p class="who">@zzecom</p>
-                    </div>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <p class="contact-line"><a href="contact/">Work with me &rarr;</a></p>
+        <!-- CTA -->
+        <section class="h-light cta-band">
+            <div class="wrap">
+                <h2>Want this for <em>your brand?</em></h2>
+                <p><a class="pill pill-lg" href="contact/">Work with me</a></p>
+            </div>
+        </section>
 
-        </div>
     </main>
 
     <footer>

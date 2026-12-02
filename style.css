@@ -339,30 +339,3 @@ footer .ft-legal{margin:40px 0 0;padding-top:22px;border-top:1px solid #232936;f
 /* footer icons: 18px glyph inside a 44px target */
 footer .ft-ico{min-width:44px;min-height:44px;justify-content:center;margin:-13px}
 footer .ft-ico-row{gap:6px}
-
-/* ---- plain proof homepage (2026-12): white page, one column, no hero ---- */
-.home{--w:720px}
-.plain-page{padding:64px 0 88px}
-.plain-page .me{display:flex;align-items:center;gap:14px;margin:0 0 56px}
-.plain-page .me img{width:56px;height:56px;border-radius:50%;filter:grayscale(1);border:1px solid var(--line)}
-.plain-page .me p{margin:0;line-height:1.3}
-.plain-page .me b{display:block;font-size:16px;font-weight:700}
-.plain-page .me span{display:block;font-size:14px;color:var(--mute)}
-.plain-page .num{margin:0}
-.plain-page .num-big{font-size:clamp(44px,9vw,72px);font-weight:700;letter-spacing:-.035em;line-height:1;margin:0 0 10px}
-.plain-page .num-lab{font-size:16px;color:var(--mute);margin:0}
-.plain-page .testi{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:end;margin:0}
-.plain-page .testi video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:10px;background:#0d1117}
-.plain-page .q{font-size:20px;line-height:1.45;margin:0 0 10px;max-width:30ch}
-.plain-page .who{font-size:14px;color:var(--mute);margin:0}
-.plain-page .shot{border:1px solid var(--line);border-radius:10px;margin:0 0 40px}
-.plain-page .shot figcaption{font-size:13px;color:var(--mute)}
-.plain-page .part{padding:0;border-top:1px solid var(--line);padding-top:22px;margin:0 0 72px}
-.plain-page .part-h{font-family:'IBM Plex Mono',Consolas,monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 28px}
-.plain-page .contact-line a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--line-3);padding-bottom:2px}
-.plain-page .contact-line a:hover{border-bottom-color:var(--ink)}
-@media(max-width:640px){
-  .plain-page{padding:44px 0 64px}
-  .plain-page .testi{grid-template-columns:1fr;gap:20px}
-  .plain-page .testi video{max-width:300px}
-}
