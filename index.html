@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css?v=v4">
-    <link rel="stylesheet" href="home.css?v=v10">
+    <link rel="stylesheet" href="home.css?v=v11">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -71,7 +71,7 @@
         <div class="wrap">
             <a class="brand" href="./" aria-label="sewu.org home"><svg class="mk" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="6" fill="#d3f05f"/><rect x="2" y="16" width="22" height="22" rx="4.5" fill="#22d3d6"/><rect x="2" y="27" width="11" height="11" rx="3" fill="#0c1e2d"/></svg><b>Sewu</b></a>
             <ul>
-                <li><a class="pill" href="contact/">Work with me</a></li>
+                <li><a class="pill" href="#contact">Work with me</a></li>
             </ul>
         </div>
     </nav>
@@ -201,11 +201,39 @@
             </div>
         </section>
 
-        <!-- CTA -->
-        <section class="h-light cta-band">
+        <!-- CONTACT -->
+        <section class="h-light contact-band" id="contact">
             <div class="wrap">
-                <h2 data-fade>Want this for <em>your brand?</em></h2>
-                <p data-fade data-delay="100"><a class="btn" href="contact/">Work with me</a></p>
+                <h2 class="center" data-fade>Work with <em>me.</em></h2>
+                <div class="contact-form home-form" data-fade data-delay="100">
+                    <form action="https://formsubmit.co/arthur@sewu.org" method="POST">
+                        <input type="hidden" name="_subject" value="New enquiry from sewu.org">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+                        <label for="hf-name">Your name</label>
+                        <input id="hf-name" type="text" name="name" autocomplete="name" required>
+
+                        <label for="hf-email">Email</label>
+                        <input id="hf-email" type="email" name="email" autocomplete="email" required>
+
+                        <label for="hf-revenue">Current monthly revenue</label>
+                        <select id="hf-revenue" name="revenue" required>
+                            <option value="">Select a range</option>
+                            <option>Under $25k/mo</option>
+                            <option>$25k - $100k/mo</option>
+                            <option>$100k - $250k/mo</option>
+                            <option>$250k - $500k/mo</option>
+                            <option>$500k - $1M/mo</option>
+                            <option>$1M+/mo</option>
+                        </select>
+
+                        <label for="hf-help">How can I help?</label>
+                        <textarea id="hf-help" name="bottleneck" required></textarea>
+
+                        <button class="btn" type="submit">Let&rsquo;s get started</button>
+                    </form>
+                </div>
             </div>
         </section>
 

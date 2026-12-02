@@ -124,3 +124,9 @@
 @media(max-width:900px){.home .proof-grid{grid-template-columns:1fr;gap:22px}}
 
 .home .h-light.alt{background:#fff}
+
+/* closing contact form */
+.home .contact-band h2{margin:0 auto 44px}
+.home .contact-band h2 em{color:var(--teal)}
+.home .home-form{max-width:680px;margin:0 auto}
+@media(max-width:760px){.home .contact-band h2{margin-bottom:28px}}
